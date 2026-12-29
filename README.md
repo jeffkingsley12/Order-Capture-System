@@ -1,7 +1,3 @@
-<<<<<<< HEAD
-# Order-Capture-System
-Smart order capture system that converts unstructured messages into structured data (Name, Item, Quantity) and stores them reliably.
-=======
 # Order Capture System
 
 WhatsApp/SMS message → structured order → SQLite + Google Sheets.
@@ -155,4 +151,3 @@ node src/parser.test.js
 ```
 
 22 tests, no dependencies, covers all message formats + edge cases.
->>>>>>> 62a21f6 (Initial commit)
