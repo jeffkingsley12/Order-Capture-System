@@ -1,7 +1,7 @@
 {
   "name": "order-capture",
   "version": "1.0.0",
-  "description": "WhatsApp Order Capture System — unstructured input to durable storage",
+  "description": "WhatsApp Order Capture System \u2014 unstructured input to durable storage",
   "main": "src/server.js",
   "scripts": {
     "start": "node src/server.js",
@@ -17,8 +17,7 @@
     "express": "^4.18.3",
     "express-rate-limit": "^7.2.0",
     "googleapis": "^140.0.0",
-    "morgan": "^1.10.0",
-    "uuid": "^9.0.1"
+    "morgan": "^1.10.0"
   },
   "devDependencies": {
     "nodemon": "^3.1.0"
